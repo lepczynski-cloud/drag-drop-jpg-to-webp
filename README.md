@@ -27,6 +27,10 @@ Drag one or more images onto the Windows BAT file or the macOS app icon. The con
 
 The BAT file checks whether Pillow is available and installs it automatically when needed. Internet access may therefore be required the first time it is used.
 
+[![Convert JPG to WEBP with One Drag on Windows #shorts](https://img.youtube.com/vi/r7EH02lHO18/hqdefault.jpg)](https://www.youtube.com/shorts/r7EH02lHO18)
+
+
+
 ## macOS
 
 ### Installation
