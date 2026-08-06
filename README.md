@@ -28,14 +28,10 @@ Drag one or more images onto the Windows BAT file or the macOS app icon. The con
 The BAT file checks whether Pillow is available and installs it automatically when needed. Internet access may therefore be required the first time it is used.
 
 
-
-Watch how it works on YouTube:
-
 Watch how it works on YouTube - [Convert JPG to WEBP with One Drag on Windows #shorts](https://www.youtube.com/shorts/r7EH02lHO18)
 
 
-![JPG to WEBP Win](JPG_to_WEBP_Win.gif)
-
+<p align="center"> <a href="JPG_to_WEBP_Win.gif"> <img src="JPG_to_WEBP_Win.gif" alt="JPG to WebP on Windows demonstration" width="600"> </a> </p>
 
 
 
@@ -88,7 +84,8 @@ Delete `JPG to WEBP.app` from `~/Applications`. No separate uninstaller is requi
 
 Watch how it works on YouTube - [Convert JPG to WEBP with One Drag on Windows #shorts](https://www.youtube.com/shorts/qB-Z4jAPE4Q)
 
-![JPG to WEBP MacOS](JPG_to_WEBP_MacOS.gif)
+
+<p align="center"> <a href="JPG_to_WEBP_MacOS.gif"> <img src="JPG_to_WEBP_MacOS.gif" alt="JPG to WebP on macOS demonstration" width="600"> </a> </p>
 
 
 ## Conversion behavior
