@@ -31,7 +31,11 @@ The BAT file checks whether Pillow is available and installs it automatically wh
 
 Watch how it works on YouTube:
 
-[![Convert JPG to WEBP with One Drag on Windows #shorts](https://img.youtube.com/vi/r7EH02lHO18/hqdefault.jpg)](https://www.youtube.com/shorts/r7EH02lHO18)
+Watch how it works on YouTube - [Convert JPG to WEBP with One Drag on Windows #shorts](https://www.youtube.com/shorts/r7EH02lHO18)
+
+
+![JPG to WEBP Win](JPG_to_WEBP_Win.gif)
+
 
 
 
@@ -82,10 +86,9 @@ You can drag the app to the Dock for easier access.
 Delete `JPG to WEBP.app` from `~/Applications`. No separate uninstaller is required.
 
 
+Watch how it works on YouTube - [Convert JPG to WEBP with One Drag on Windows #shorts](https://www.youtube.com/shorts/qB-Z4jAPE4Q)
 
-Watch how it works on YouTube:
-
-[![Convert JPG to WEBP with One Drag on Windows #shorts](https://img.youtube.com/vi/qB-Z4jAPE4Q/hqdefault.jpg)](https://www.youtube.com/shorts/qB-Z4jAPE4Q)
+![JPG to WEBP MacOS](JPG_to_WEBP_MacOS.gif)
 
 
 ## Conversion behavior
