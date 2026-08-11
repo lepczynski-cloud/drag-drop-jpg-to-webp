@@ -1,9 +1,29 @@
+# Python virtual environments
 .venv/
+venv/
+env/
+
+# Python cache and bytecode
 __pycache__/
 *.py[cod]
-.DS_Store
+*$py.class
+
+# Test, type-checking and lint caches
 .pytest_cache/
 .mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build and packaging artifacts
 build/
 dist/
 *.egg-info/
+
+# IDE / editor settings
+.idea/
+.vscode/
+
+# OS-generated files
+.DS_Store
+Thumbs.db

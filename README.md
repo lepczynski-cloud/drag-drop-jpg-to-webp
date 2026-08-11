@@ -13,6 +13,7 @@ Drag one or more images onto the Windows BAT file or the macOS app icon. The con
 ├── macos/
 │   └── Install JPG to WEBP App.command
 ├── LICENSE
+├── THIRD_PARTY_NOTICES.md
 └── README.md
 ```
 
@@ -27,13 +28,13 @@ Drag one or more images onto the Windows BAT file or the macOS app icon. The con
 
 The BAT file checks whether Pillow is available and installs it automatically when needed. Internet access may therefore be required the first time it is used.
 
-
 Watch how it works on YouTube - [Convert JPG to WEBP with One Drag on Windows #shorts](https://www.youtube.com/shorts/r7EH02lHO18)
 
-
-<p align="center"> <a href="JPG_to_WEBP_Win.gif"> <img src="JPG_to_WEBP_Win.gif" alt="JPG to WebP on Windows demonstration" width="600"> </a> </p>
-
-
+<p align="center">
+  <a href="JPG_to_WEBP_Win.gif">
+    <img src="JPG_to_WEBP_Win.gif" alt="JPG to WebP on Windows demonstration" width="600">
+  </a>
+</p>
 
 ## macOS
 
@@ -81,12 +82,13 @@ You can drag the app to the Dock for easier access.
 
 Delete `JPG to WEBP.app` from `~/Applications`. No separate uninstaller is required.
 
+Watch how it works on YouTube - [Convert JPG to WEBP with One Drag on macOS #shorts](https://www.youtube.com/shorts/qB-Z4jAPE4Q)
 
-Watch how it works on YouTube - [Convert JPG to WEBP with One Drag on Windows #shorts](https://www.youtube.com/shorts/qB-Z4jAPE4Q)
-
-
-<p align="center"> <a href="JPG_to_WEBP_MacOS.gif"> <img src="JPG_to_WEBP_MacOS.gif" alt="JPG to WebP on macOS demonstration" width="600"> </a> </p>
-
+<p align="center">
+  <a href="JPG_to_WEBP_MacOS.gif">
+    <img src="JPG_to_WEBP_MacOS.gif" alt="JPG to WebP on macOS demonstration" width="600">
+  </a>
+</p>
 
 ## Conversion behavior
 
@@ -103,6 +105,10 @@ Example:
 ```text
 holiday-photo.jpg -> holiday-photo.webp
 ```
+
+## Third-party software
+
+This project uses [Pillow](https://github.com/python-pillow/Pillow) for image processing. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution and licensing information.
 
 ## Disclaimer
 
